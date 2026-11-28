@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below, and please also cite the original methods listed in the README (Engelmann et al. 2016, Wang et al. 2020, Yariv et al. 2020)."
+title: "silalign: differentiable silhouette alignment of TSDF shape priors"
+type: software
+authors:
+  - family-names: Maier
+    given-names: Niels
+version: 0.1.0
+license: MIT
+repository-code: "https://github.com/NMme/silalign"
+keywords:
+  - differentiable rendering
+  - signed distance function
+  - shape prior
+  - pose estimation
+  - pytorch

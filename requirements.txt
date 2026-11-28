@@ -1,0 +1,10 @@
+numpy>=1.22
+torch>=1.12
+pyquaternion>=0.9
+scikit-image>=0.19
+pillow>=9.0
+# optional: visualisation
+plotly>=5.0
+matplotlib>=3.5
+# tests
+pytest>=7.0

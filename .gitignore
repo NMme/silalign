@@ -1,0 +1,15 @@
+# environments
+.venv/
+venv/
+
+# python artefacts
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+
+# shape manifold data (not redistributed, see README) and generated outputs
+data/
+output/
