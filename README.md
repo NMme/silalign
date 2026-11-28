@@ -1,5 +1,8 @@
 # silalign
 
+[![tests](https://github.com/NMme/silalign/actions/workflows/tests.yml/badge.svg)](https://github.com/NMme/silalign/actions/workflows/tests.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+
 **Differentiable silhouette alignment of TSDF shape priors – a small, tested reference implementation in PyTorch.**
 
 `silalign` renders the silhouette of an object represented by a truncated signed distance function (TSDF) on a
